@@ -1,5 +1,6 @@
 ## Hi there 👋
  个人博客: [FlamePD.top](https://flamepd.top)
+ 个人邮箱：me@flamepd.top
 <!--
 **Flame-PD/Flame-PD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
