@@ -1,6 +1,7 @@
 ## Hi there 👋
  个人博客: [FlamePD.top](https://flamepd.top)
  个人邮箱：me@flamepd.top
+ 最近正在研究小游戏！欢迎各位参与！
 <!--
 **Flame-PD/Flame-PD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
